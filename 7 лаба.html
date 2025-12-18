@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Витебское кадетское училище — Лужесно</title>
+
+  <meta name="description" content="Витебское кадетское училище в деревне Лужесно — кадетское образование, дисциплина и патриотическое воспитание.">
+  <meta name="keywords" content="Витебское кадетское училище, ВКУ, Лужесно, кадеты, кадетское образование">
+
+  <link rel="icon" type="image/png" href="https://belkadet.by/wp-content/uploads/2014/02/%D0%92%D0%9A%D0%A3.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    :root {
+      --blue:#1f3c88;
+      --gold:#f2c94c;
+      --light:#f5f7fa;
+    }
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+    body{background:var(--light);color:#222;line-height:1.6}
+    .container{width:90%;max-width:1200px;margin:0 auto}
+
+    header{background:var(--blue);color:#fff}
+    .topbar{display:flex;justify-content:space-between;align-items:center;padding:15px 0}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:bold;font-size:18px}
+    .logo img{width:40px;height:40px}
+    nav ul{list-style:none;display:flex;gap:25px}
+    .dropdown{position:relative}
+    .dropdown-menu{position:absolute;top:100%;right:0;background:#fff;list-style:none;min-width:220px;display:none;box-shadow:0 10px 25px rgba(0,0,0,.15)}
+    .dropdown-menu li a{display:block;padding:10px 15px;color:#000;text-decoration:none}
+    .dropdown-menu li a:hover{background:var(--light)}
+    .dropdown:hover .dropdown-menu{display:block}
+    nav a{color:#fff;text-decoration:none;font-weight:500}
+
+    .banner img{width:100%;display:block}
+
+    section{padding:60px 0}
+
+    .two-cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+    .card-wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px}
+    .card{background:#fff;padding:25px;border-radius:10px;text-align:center}
+    .card i{font-size:36px;color:var(--blue);margin-bottom:15px}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .gallery img{width:100%;border-radius:10px}
+
+    footer{background:var(--blue);color:#fff;text-align:center;padding:25px 0}
+
+    @media(max-width:900px){
+      .two-cols,.card-wrap,.gallery{grid-template-columns:1fr}
+      nav ul{flex-direction:column;gap:10px}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container topbar">
+    <div class="logo">
+      <img src="https://belkadet.by/wp-content/uploads/2014/02/%D0%92%D0%9A%D0%A3.jpg" alt="Герб ВКУ">
+      Витебское кадетское училище
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#about">Об училище</a></li>
+        <li><a href="#education">Обучение</a></li>
+        <li><a href="#" onclick="admissionAlert()">Поступление</a></li>
+        <li class="dropdown">
+          <a href="#contacts">Контакты</a>
+          <ul class="dropdown-menu">
+            <li><a href="tel:+375212123456">+375 (212) 12-34-56</a></li>
+            <li><a href="tel:+375291234567">+375 (29) 123-45-67</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="banner">
+  <img src="https://vku.by/wp-content/uploads/2025/02/headerv3-scaled.jpg" alt="Витебское кадетское училище">
+</div>
+
+<section id="about">
+  <div class="container">
+    <h2>Витебское кадетское училище</h2>
+    <p>Витебское кадетское училище, расположенное в деревне Лужесно, осуществляет подготовку учащихся на основе строгой дисциплины, патриотизма и качественного общего образования. Училище формирует у кадетов ответственность, уважение к истории и традициям Республики Беларусь, а также готовность к дальнейшему обучению в военных и гражданских учебных заведениях.</p>
+
+    <div class="card-wrap">
+      <div class="card">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <h3>Образование</h3>
+        <p>Образовательный процесс сочетает углублённое изучение общеобразовательных дисциплин с элементами военной и физической подготовки, что позволяет кадетам получить прочную базу знаний и навыков.</p>
+      </div>
+      <div class="card">
+        <i class="fa-solid fa-shield"></i>
+        <h3>Воспитание</h3>
+        <p>В училище особое внимание уделяется воспитательной работе, направленной на формирование ответственности, дисциплины, организованности и лидерских качеств, необходимых будущим офицерам и руководителям.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="container two-cols">
+    <div>
+      <h2>Учебный процесс</h2>
+      <p>Учебный процесс направлен на всестороннее развитие личности кадета, развитие интеллектуальных, физических и моральных качеств, а также подготовку к дальнейшему обучению в профильных учебных заведениях и прохождению службы.</p>
+    </div>
+    <img src="https://io.sb.by/storage01/iblock/068/068e76df8480cd8f03166c762d1d7610.jpg" alt="фото" style="width:100%;border-radius:10px">
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <h2>Галерея</h2>
+    <div class="gallery">
+      <img src="https://io.sb.by/storage01/iblock/c94/yfkxsfabjog1e3947hgk71m3dptnpkkt.jpg" alt="знаменка">
+      <img src="https://avatars.mds.yandex.net/i?id=3aa19f237937d41839ebf17034e1a67252a6d4eb-5669789-images-thumbs&n=13" alt="общее фото">
+      <img src="https://vitvesti.by/images/y2023/10-31/zum2k5lqfxyxuwc5m1m1jgx5ngt2shfk.jpg" alt="Плац">
+    </div>
+  </div>
+</section>
+
+<footer id="contacts">
+  <div class="container">
+    <p>&copy; 2025 Витебское кадетское училище, д. Лужесно</p>
+  </div>
+</footer>
+
+<script>
+  function admissionAlert(){
+    alert('Обратитесь в приёмную комиссию Витебского кадетского училища для получения информации о поступлении.');
+  }
+</script>
+
+</body>
+</html>
